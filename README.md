@@ -17,6 +17,7 @@ The system continuously measures network conditions, predicts the current state,
 
 ## 2. Closed-Loop Architecture
 
+```text
 
 Network Telemetry
        |
@@ -47,7 +48,7 @@ Network Response
                     Re-measure Network
                             |
                             +----> Feedback Loop
-
+```
 ## Technology Stack
 
 ### Programming Languages
@@ -96,10 +97,12 @@ Network Response
 - Python Virtual Environment
 
 ### Project Automation
+```bash
 - Bash startup and shutdown scripts
 - `requirements.txt`
 - `run.sh`
 - `stop.sh`
+```
 
 ## System Architecture
 
@@ -124,15 +127,17 @@ Activate the project environment:
 ```bash
 cd /mnt/c/Users/varun/network-congestion-system
 source ~/network-congestion-venv/bin/activate
+```
 
 ## Start the complete system:
-
+```
 ./run.sh
-
+```
 ## Open the dashboard:
 
 http://127.0.0.1:5000
 
 ## Stop the system:
-
+```
 ./stop.sh
+```
